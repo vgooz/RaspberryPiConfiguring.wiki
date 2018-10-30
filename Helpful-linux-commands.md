@@ -4,6 +4,7 @@
 
 `sudo halt`&nbsp;&nbsp;#Works like shutdown
 
+##### File System commands
 `cd <foldername>`&nbsp;&nbsp;#Make folder current
 
 `ls`&nbsp;&nbsp;#View files and folders list in current directory
@@ -14,6 +15,7 @@
 
 `sudo cp <sourcefilename> <destinationfilename>`&nbsp;&nbsp;#Copy file to destination folder
 
+##### Show system logs
 `journalctl -xe`&nbsp;&nbsp;#View system log
 
 `dmesg`&nbsp;&nbsp;#View system output console
@@ -37,3 +39,13 @@
 `wget https://linktopackage/packagename.deb`&nbsp;&nbsp;#Download package and save package into current directory
 
 `sudo dpkg -i packagename.deb`&nbsp;&nbsp;#Install software from the package
+
+##### Enable/Disable service, Start/Stop/Restart, View service executing status
+```
+sudo systemctl enable <servicename>
+sudo systemctl disable <servicename>
+sudo systemctl start <servicename>
+sudo systemctl status <servicename>
+sudo systemctl stop <servicename>
+sudo systemctl restart <servicename>
+```
