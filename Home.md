@@ -4,3 +4,4 @@ Welcome to the RaspberryPiConfiguring wiki!
 * [Update System and Installed packages](https://github.com/vgooz/RaspberryPiConfiguring/wiki/Update-system-and-installed-packages)
 * [Force HDMI using when TV was not enabled first](https://github.com/vgooz/RaspberryPiConfiguring/wiki/TV-HDMI-fix)
 * [Install and configure simple print server](https://github.com/vgooz/RaspberryPiConfiguring/wiki/Install-print-server)
+* [Install and configure network scanner](https://github.com/vgooz/RaspberryPiConfiguring/wiki/Install-and-configure-network-scanner)
