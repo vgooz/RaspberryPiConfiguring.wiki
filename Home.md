@@ -5,3 +5,4 @@ Welcome to the RaspberryPiConfiguring wiki!
 * [Force HDMI using when TV was not enabled first](https://github.com/vgooz/RaspberryPiConfiguring/wiki/TV-HDMI-fix)
 * [Install and configure simple print server](https://github.com/vgooz/RaspberryPiConfiguring/wiki/Install-print-server)
 * [Install and configure network scanner](https://github.com/vgooz/RaspberryPiConfiguring/wiki/Install-and-configure-network-scanner)
+* [Install and configure Deluge bitTorrent client](https://github.com/vgooz/RaspberryPiConfiguring/wiki/Install-and-configure-Deluge-bitTorrent-client)
