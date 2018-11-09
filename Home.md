@@ -10,3 +10,4 @@ Welcome to the RaspberryPiConfiguring wiki!
 * [Games Streaming with Raspberry Pi](https://github.com/vgooz/RaspberryPiConfiguring/wiki/Games-Streaming-with-Raspberry-Pi)
 * [Torrent TV with ACE Stream using](https://github.com/vgooz/RaspberryPiConfiguring/wiki/Torrent-TV-with-ACE-Stream-using)
 * [Torrent TV via Ace Steram Http Proxy](https://github.com/vgooz/RaspberryPiConfiguring/wiki/Torrent-TV-via-Ace-Steram-Http-Proxy)
+* [Monitoring tools](https://github.com/vgooz/RaspberryPiConfiguring/wiki/Monitoring-Tools)
