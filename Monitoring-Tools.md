@@ -29,3 +29,5 @@ sudo dpkg -i htop_2.0.2-2_armhf.deb
 In case you want create new default config file
 
 `rm -rf ~/.config/htop/htoprc`
+
+`htop`
