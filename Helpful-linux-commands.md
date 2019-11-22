@@ -48,4 +48,5 @@ sudo systemctl start <servicename>
 sudo systemctl status <servicename>
 sudo systemctl stop <servicename>
 sudo systemctl restart <servicename>
+sudo systemctl daemon-reload
 ```
