@@ -8,6 +8,20 @@ Add the following record to enable WINS support
 
 `wins support = yes`
 
+Share specific folder
+
+```
+[openHAB2-conf]
+  comment=openHAB2 site configuration
+  path=/etc/openhab2
+  browseable=Yes
+  writeable=Yes
+  only guest=no
+  public=no
+  create mask=0777
+  directory mask=0777
+```
+
 Add user as Samba user and setup password
 
 `sudo smbpasswd -a osmc`
