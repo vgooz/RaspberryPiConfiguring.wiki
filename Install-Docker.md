@@ -44,3 +44,12 @@ Create master node
 To Check that Docker works properly
 
 `docker run hello-world`
+
+To delete all containers including its volumes
+
+`docker rm -vf $(docker ps -a -q)`
+
+To delete all the images.
+Remember, you should remove all the containers before removing all the images from which those containers were created.
+
+`docker rmi -f $(docker images -a -q)`
