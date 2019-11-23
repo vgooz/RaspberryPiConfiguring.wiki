@@ -20,8 +20,6 @@
 
 `dmesg`&nbsp;&nbsp;#View system output console
 
-`sudo systemctl daemon-reload`&nbsp;&nbsp;#Reload linux services/deaemons with new settings
-
 `netstat -an`&nbsp;&nbsp;#Look used ports
 
 ##### Update OSMC from command line
@@ -29,7 +27,14 @@
 
 `sudo apt-get dist-upgrade`&nbsp;&nbsp;#Upgrade installed packages
 
-`sudo pkill -f scriptname.py`&nbsp;&nbsp;#Kill python process or another process
+`wget https://linktopackage/packagename.deb`&nbsp;&nbsp;#Download package and save package into current directory
+
+`sudo dpkg -i packagename.deb`&nbsp;&nbsp;#Install software from the package
+
+##### Users Management
+`passwd`&nbsp;&nbsp;#Change password
+
+`sudo passwd root`&nbsp;&nbsp;#Enable root access
 
 `sudo adduser <username> <groupname>`&nbsp;&nbsp;#Add user into group
 
@@ -37,12 +42,9 @@
 
 `sudo chmod 774 scriptname.py`&nbsp;&nbsp;#Add executable permissions for some python script
 
-`wget https://linktopackage/packagename.deb`&nbsp;&nbsp;#Download package and save package into current directory
-
-`sudo dpkg -i packagename.deb`&nbsp;&nbsp;#Install software from the package
-
 ##### Enable/Disable service, Start/Stop/Restart, View service executing status
 ```
+sudo pkill -f scriptname.py
 sudo systemctl enable <servicename>
 sudo systemctl disable <servicename>
 sudo systemctl start <servicename>
