@@ -35,3 +35,6 @@ To start Home Assistant now, use this command
 
 `sudo systemctl start home-assistant@homeassistant`
 
+Web interface
+
+`http://192.168.1.100:8123`
