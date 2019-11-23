@@ -24,6 +24,7 @@
 
 `netstat -an`&nbsp;&nbsp;#Look used ports
 
+##### Update OSMC from command line
 `sudo apt-get update`&nbsp;&nbsp;#Update packages list
 
 `sudo apt-get dist-upgrade`&nbsp;&nbsp;#Upgrade installed packages
