@@ -12,6 +12,8 @@ Give the ‘osmc’ user the ability to run Docker
 
 `sudo usermod -aG docker osmc`
 
+Log out and log back in so that your group membership is re-evaluated
+
 Import Docker CPG key
 
 `sudo curl https://download.docker.com/linux/raspbian/gpg`
@@ -33,7 +35,7 @@ Start the Docker service
 
 To verify that Docker is installed and running
 
-`sudo docker info`
+`docker info`
 
 Create master node
 
