@@ -40,3 +40,7 @@ To verify that Docker is installed and running
 Create master node
 
 `docker swarm init`
+
+To Check that Docker works properly
+
+`docker run hello-world`
