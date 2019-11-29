@@ -4,8 +4,13 @@ Install GO language 1.11.13
 ```
 wget https://storage.googleapis.com/golang/go1.11.13.linux-armv6l.tar.gz
 sudo tar -C /usr/local -xzf go1.11.13.linux-armv6l.tar.gz
-export PATH=$PATH:/usr/local/go/bin # put into ~/.profile
+export PATH=$PATH:/usr/local/go/bin
 ```
+Put PATH into ~/.profile
+
+`sudo nano ~/.profile`
+
+`PATH="$PATH:/usr/local/go/bin"`
 
 Check Version
 
