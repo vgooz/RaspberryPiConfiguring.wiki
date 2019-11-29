@@ -28,7 +28,7 @@ Compile Serial to TCP Bridge Protocol binary
 
 Create config file
 
-`sudo nano /usr/local/go/bin/config.json`
+`sudo nano ~/go/bin/config.json`
 
 ```
 {
