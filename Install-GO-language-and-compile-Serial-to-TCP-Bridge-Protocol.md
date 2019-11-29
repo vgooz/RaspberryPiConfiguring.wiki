@@ -20,3 +20,19 @@ sudo apt-get install gcc
 Compile Serial to TCP Bridge Protocol binary
 
 `go get -u github.com/RoanBrand/SerialToTCPBridgeProtocol`
+
+Create config file
+
+`sudo nano /usr/local/go/bin/config.json`
+
+```
+{
+  "gateways": [
+    {
+      "gateway name": "Gateway for Arduino Uno",
+      "comport name": "/dev/ttyUSB0",
+      "baud rate": 9600
+    }
+  ]
+}
+```
