@@ -20,8 +20,24 @@ anytoken
 
 Configure Ace Stream work as daemon service and start on boot
 
+`sudo nano /etc/systemd/system/acestream.service`
+
 ```
-sudo cp /opt/acestream/acestream.service /etc/systemd/system
+[Unit]
+Description=Acestream Service
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/opt/acestream/acestream.start
+ExecStop=/opt/acestream/acestream.stop
+Restart=on-abort
+
+[Install]
+WantedBy=multi-user.target
+```
+
+```
 sudo systemctl enable acestream
 sudo systemctl start acestream
 sudo systemctl status acestream
