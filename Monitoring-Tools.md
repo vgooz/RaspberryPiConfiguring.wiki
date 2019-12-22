@@ -31,3 +31,16 @@ In case you want create new default config file
 `rm -rf ~/.config/htop/htoprc`
 
 `htop`
+
+Monitoring disks input/output by processes with using iotop
+
+Install iotop
+```
+wget http://guichaz.free.fr/iotop/files/iotop-0.6.tar.gz
+tar -C ~/ -xzf iotop-0.6.tar.gz
+cd iotop-0.6
+sudo python setup.py install
+```
+Run iotop for monitoring processes
+
+`sudo /usr/local/sbin/iotop -o -P -a`
