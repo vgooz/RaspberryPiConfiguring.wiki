@@ -1,4 +1,4 @@
-## Short list of the console monitoring tools to view CPU loading, Memory usage, frequency
+## Short list of the console monitoring tools to view CPU loading, Memory usage, frequency, disks input/output
 
 tload provides a basic system load graph
 
