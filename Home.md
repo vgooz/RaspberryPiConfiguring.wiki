@@ -18,3 +18,4 @@ Welcome to the RaspberryPiConfiguring wiki!
 * [Configuring Samba](https://github.com/vgooz/RaspberryPiConfiguring/wiki/Configuring-Samba)
 * [Install Mosquitto MQTT Brocker](https://github.com/vgooz/RaspberryPiConfiguring/wiki/Install-Mosquitto-MQTT-Brocker)
 * [Install Node.js](https://github.com/vgooz/RaspberryPiConfiguring/wiki/Install-Node.js)
+* [Install HomeBridge](https://github.com/vgooz/RaspberryPiConfiguring/wiki/Install-HomeBridge)
