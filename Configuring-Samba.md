@@ -1,4 +1,7 @@
 ## Configure Samba users and shares.
+Install Samba
+
+`sudo apt-get install samba`
 
 Add support Samba shares by Windows PC
 
