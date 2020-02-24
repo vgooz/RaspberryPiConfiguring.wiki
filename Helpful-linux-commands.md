@@ -53,3 +53,7 @@ sudo systemctl stop <servicename>
 sudo systemctl restart <servicename>
 sudo systemctl daemon-reload
 ```
+
+Keep script running after logout in the terminal
+
+`nohup python fancontrol.py &`
