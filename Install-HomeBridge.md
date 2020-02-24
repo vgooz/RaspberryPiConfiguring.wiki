@@ -84,3 +84,5 @@ WantedBy=multi-user.target
 `systemctl start homebridge`
 
 `systemctl status homebridge`
+
+`journalctl -f -u homebridge`
