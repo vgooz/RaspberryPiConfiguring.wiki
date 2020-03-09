@@ -55,7 +55,7 @@ Type=simple
 User=osmc
 # Adapt this to your specific setup (could be /usr/bin/homebridge)
 # See comments below for more information
-Environment=PATH=/home/osmc/.nvm/versions/node/v13.9.0/bin
+Environment=PATH=/home/osmc/.nvm/versions/node/v13.9.0/bin:/usr/local/bin
 WorkingDirectory=/home/osmc/
 ExecStart=/home/osmc/.nvm/versions/node/v13.9.0/bin/homebridge -U /home/osmc/.homebridge
 Restart=on-failure
