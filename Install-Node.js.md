@@ -55,6 +55,10 @@ Check current node version that is using
 
 `nvm current`
 
+Add Node JS into path variables
+
+`export PATH=$PATH:/home/osmc/.nvm/versions/node/v13.9.0/bin`
+
 Remove Node.js
 
 `sudo apt-get remove nodejs`
