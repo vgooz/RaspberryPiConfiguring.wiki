@@ -41,7 +41,7 @@ Check Node.js version
 
 Install additional specific node version (8.9.4)
 
-`nvm install --ltsnvm install 8.9.4`
+`nvm install 8.9.4`
 
 List installed node versions
 
