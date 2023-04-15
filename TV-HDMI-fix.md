@@ -1,5 +1,7 @@
 ## TV is not detected unless powered on first
 
+Open the /boot/config.txt file and modify the vc4-kms-v3d driver to vc4-fkms-v3d driver
+
 Enable TV first than enable Raspberry Pi and create edid.dat file
 
 `sudo tvservice -d edid.dat`
